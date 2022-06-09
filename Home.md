@@ -20,7 +20,7 @@ items separated by comma and space
 
 **modid:itemid,lava** - is bad
 
-**modid:itemid, lava ** - is good
+**modid:itemid, lava** - is good
 
 
 `# Configuration file`
